@@ -8,7 +8,7 @@ const cesiumBaseUrl = "cesiumStatic";
 // https://vitejs.dev/config/
 export default defineConfig({
   // IMPORTANT: Change 'twin-unterturkheim' to your actual GitHub repository name
-  base: "/twin-unterturkheim/",
+  base: "/AJD_SID/",
   define: {
     CESIUM_BASE_URL: JSON.stringify(`./${cesiumBaseUrl}`),
   },
